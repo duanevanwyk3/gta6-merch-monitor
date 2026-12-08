@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-08T16:55:49Z",
+ "last_checked": "2026-12-08T17:05:49Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -146,18 +146,6 @@
      "in_stock": false
     }
    ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-08T13:37:52Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set",
-   "title": "Vice Beach Tennis Set",
-   "price": "$149.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3tKdSdaNybLt5MLWf1BMzG/92b3c0d645d96e527fe3610959b2b040/RockstarStore_BeachTennis_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-08T13:37:52Z"
   },
@@ -1158,6 +1146,18 @@
    "last_change": "2026-12-08T13:37:52Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set",
+   "title": "Vice Beach Tennis Set",
+   "price": "$149.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3tKdSdaNybLt5MLWf1BMzG/92b3c0d645d96e527fe3610959b2b040/RockstarStore_BeachTennis_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-08T17:05:49Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-gradient-tee",
    "title": "Vice City™ Gradient Tee",
    "price": "$29.99",
@@ -1498,5 +1498,12 @@
    "last_change": "2026-12-08T13:37:52Z"
   }
  ],
- "events": []
+ "events": [
+  {
+   "time": "2026-12-08T17:05:49Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice Beach Tennis Set ($149.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set"
+  }
+ ]
 }
