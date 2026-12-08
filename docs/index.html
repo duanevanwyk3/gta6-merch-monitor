@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA VI Drop Monitor</title>
+<meta name="description" content="Unofficial stock monitor for GTA VI merch on the Rockstar Store.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0a1a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  :root{
+    --bg:#0b0a1a; --panel:#15132b; --panel2:#1d1a3a; --line:#2c2852;
+    --text:#f4f1ff; --muted:#a39fc4; --pink:#ff4fa3; --orange:#ff9a3c; --teal:#2de2c9;
+    --ok:#2de28a; --bad:#ff5f6d; --grad:linear-gradient(90deg,#ff4fa3,#ff9a3c);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 500px at 50% -200px,#3a1650 0%,transparent 70%),var(--bg);
+       color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+  header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+  h1{margin:0;font-size:clamp(28px,5vw,44px);letter-spacing:-.02em;line-height:1}
+  h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);margin-top:6px}
+  .live{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:14px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(45,226,138,.6);animation:pulse 2s infinite}
+  .dot.stale{background:var(--orange);animation:none}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(45,226,138,0)}100%{box-shadow:0 0 0 0 rgba(45,226,138,0)}}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .stat b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+  .stat small{color:var(--muted)}
+  .stat.hot b{color:var(--ok)}
+  .warn{background:#3a1d12;border:1px solid #7a3a1c;color:#ffd2b0;border-radius:12px;padding:10px 14px;margin-bottom:16px;display:none}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+  .tabs{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .tabs button{border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:999px;font:inherit;cursor:pointer}
+  .tabs button.on{background:var(--grad);color:#1a0b1a;font-weight:600}
+  input[type=search]{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:9px 16px;font:inherit}
+  .btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
+  .btn.on{border-color:var(--teal);color:var(--teal)}
+  .layout{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+  @media(max-width:900px){.layout{grid-template-columns:1fr}}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-2px);border-color:#4a4380}
+  .card.in{border-color:rgba(45,226,138,.55);box-shadow:0 0 0 1px rgba(45,226,138,.25),0 8px 30px -12px rgba(45,226,138,.5)}
+  .thumb{aspect-ratio:1/1;background:linear-gradient(160deg,#ff4fa3 0%,#ff9a3c 55%,#2de2c9 130%);position:relative}
+  .thumb:not(:has(img))::after{content:"VI";position:absolute;inset:0;display:grid;place-items:center;font:800 56px/1 system-ui;color:rgba(255,255,255,.55)}
+  @media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.body{padding:10px}.title{font-size:14px}.card .go{font-size:12px;padding:7px}.stat b{font-size:22px}}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .card.out .thumb img{filter:grayscale(.75) brightness(.8)}
+  .pill{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+  .pill.in{background:var(--ok);color:#06210f}.pill.out{background:#1b1930;color:#fff}
+  .pill.new{left:auto;right:10px;background:#ffc93c;color:#2a1a00}
+  .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .title{font-weight:600;line-height:1.25}
+  .price{color:var(--muted);font-variant-numeric:tabular-nums}
+  .sizes{display:flex;flex-wrap:wrap;gap:5px}
+  .sz{font-size:12px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);color:var(--muted);text-decoration:line-through}
+  .sz.ok{color:#06210f;background:var(--ok);border-color:var(--ok);text-decoration:none;font-weight:600}
+  .card .go{margin-top:auto;text-align:center;text-decoration:none;font-size:14px;padding:8px;border-radius:10px;background:var(--panel2);border:1px solid var(--line)}
+  .card.in .go{background:var(--grad);color:#1a0b1a;font-weight:700;border:0}
+  aside{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;position:sticky;top:16px}
+  aside h2{margin:0 0 10px;font-size:16px}
+  .feed{list-style:none;margin:0;padding:0;max-height:70vh;overflow:auto}
+  .feed li{padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+  .feed li:first-child{border-top:0}
+  .feed time{display:block;color:var(--muted);font-size:12px}
+  .feed a{text-decoration:none}
+  .feed .restock,.feed .new{color:var(--ok)}
+  .feed .soldout,.feed .removed{color:var(--muted)}
+  .empty{color:var(--muted);text-align:center;padding:50px 20px;border:1px dashed var(--line);border-radius:16px}
+  footer{color:var(--muted);font-size:13px;margin-top:30px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>GTA VI <span>Drop Monitor</span></h1>
+      <div class="sub">Live stock for the Grand Theft Auto VI Collection on the official Rockstar Store</div>
+    </div>
+    <div class="live"><span class="dot" id="dot"></span><span id="liveText">Loading…</span></div>
+  </header>
+
+  <div class="stats">
+    <div class="stat hot"><b id="sIn">–</b><small>in stock</small></div>
+    <div class="stat"><b id="sOut">–</b><small>sold out</small></div>
+    <div class="stat"><b id="sAll">–</b><small>products tracked</small></div>
+    <div class="stat"><b id="sNext">–</b><small>next check</small></div>
+  </div>
+
+  <div class="warn" id="warn"></div>
+
+  <div class="toolbar">
+    <div class="tabs" id="tabs">
+      <button data-f="all" class="on">All</button>
+      <button data-f="in">In stock</button>
+      <button data-f="out">Sold out</button>
+      <button data-f="new">New</button>
+    </div>
+    <input type="search" id="q" placeholder="Search merch…">
+    <button class="btn" id="notifyBtn" title="Browser alert while this tab is open">🔔 Alerts in this tab</button>
+    <button class="btn" id="installBtn" hidden>📲 Install app</button>
+  </div>
+
+  <div class="layout">
+    <main><div class="grid" id="grid"></div></main>
+    <aside>
+      <h2>Recent activity</h2>
+      <ul class="feed" id="feed"></ul>
+    </aside>
+  </div>
+
+  <footer>Unofficial fan tool. Not affiliated with Rockstar Games. Always buy at
+    <a href="https://store.rockstargames.com/grand-theft-auto-vi-collection" target="_blank" rel="noopener">store.rockstargames.com</a>.</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let data = null, filter = "all", seenEvents = null, notifyOn = false;
+
+const ago = iso => {
+  const s = Math.round((Date.now() - new Date(iso)) / 1000);
+  if (s < 60) return "just now";
+  if (s < 3600) return Math.floor(s / 60) + " min ago";
+  if (s < 86400) return Math.floor(s / 3600) + " h ago";
+  return Math.floor(s / 86400) + " d ago";
+};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const IN_APP = !!window.Android;   // running inside the VI Drops Android app
+
+async function load() {
+  try {
+    if (IN_APP) {
+      const text = await new Promise(res => setTimeout(() => res(window.Android.getStatus()), 0));
+      if (!text) throw new Error("offline");
+      data = JSON.parse(text);
+    } else {
+      const r = await fetch("status.json?t=" + Date.now(), {cache: "no-store"});
+      if (!r.ok) throw new Error(r.status);
+      data = await r.json();
+    }
+  } catch (e) {
+    data = data || null;
+  }
+  render();
+  checkNewEvents();
+}
+
+function render() {
+  if (!data || !data.products) {
+    $("liveText").textContent = "Waiting for the first check…";
+    $("dot").classList.add("stale");
+    $("grid").innerHTML = '<div class="empty">No data yet. The first check runs a few minutes after the GitHub workflow starts.</div>';
+    return;
+  }
+  const ps = data.products, interval = data.interval_min || 10;
+  const age = (Date.now() - new Date(data.last_checked)) / 60000;
+  const stale = age > interval * 2 + 15;
+  $("dot").classList.toggle("stale", stale);
+  $("liveText").textContent = (stale ? "Last check " : "Checked ") + ago(data.last_checked);
+  const inN = ps.filter(p => p.in_stock).length;
+  $("sIn").textContent = inN; $("sOut").textContent = ps.length - inN; $("sAll").textContent = ps.length;
+  const nextMin = Math.max(0, Math.round(interval - age));
+  $("sNext").textContent = stale ? "paused" : (nextMin <= 0 ? "now" : "~" + nextMin + " min");
+  const w = stale ? "Checks look paused. GitHub may have delayed or disabled the scheduled workflow; open the Actions tab to restart it." : data.last_error;
+  $("warn").style.display = w ? "block" : "none"; $("warn").textContent = w || "";
+
+  const q = $("q").value.trim().toLowerCase();
+  const list = ps.filter(p =>
+    (filter === "all" || (filter === "in" && p.in_stock) || (filter === "out" && !p.in_stock) || (filter === "new" && p.is_new)) &&
+    (!q || p.title.toLowerCase().includes(q)));
+  $("grid").innerHTML = list.length ? list.map(p => `
+    <article class="card ${p.in_stock ? "in" : "out"}">
+      <div class="thumb">
+        ${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
+        <span class="pill ${p.in_stock ? "in" : "out"}">${p.in_stock ? (p.preorder ? "Pre-order" : "In stock") : "Sold out"}</span>
+        ${p.is_new ? '<span class="pill new">New</span>' : ""}
+      </div>
+      <div class="body">
+        <div class="title">${esc(p.title)}</div>
+        <div class="price">${esc(p.price || "")}</div>
+        ${p.sizes && p.sizes.length ? `<div class="sizes">${p.sizes.map(s => `<span class="sz ${s.in_stock ? "ok" : ""}">${esc(s.size)}</span>`).join("")}</div>` : ""}
+        <a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">${p.in_stock ? "Buy on Rockstar Store →" : "View on store"}</a>
+      </div>
+    </article>`).join("") : '<div class="empty">Nothing matches.</div>';
+
+  const ev = data.events || [];
+  $("feed").innerHTML = ev.length ? ev.slice(0, 50).map(e =>
+    `<li class="${esc(e.type)}"><time>${ago(e.time)}</time><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.text)}</a></li>`).join("")
+    : '<li style="color:var(--muted)">No changes yet. New drops and restocks will show up here.</li>';
+}
+
+function checkNewEvents() {
+  if (!data || !data.events) return;
+  const ids = new Set(data.events.map(e => e.time + e.url + e.type));
+  if (seenEvents && notifyOn) {
+    for (const e of data.events) {
+      if (!seenEvents.has(e.time + e.url + e.type) && (e.type === "new" || e.type === "restock")) {
+        try { new Notification("GTA VI merch drop!", {body: e.text}); } catch (_) {}
+        try { const a = new AudioContext(), o = a.createOscillator(); o.frequency.value = 880; o.connect(a.destination); o.start(); o.stop(a.currentTime + .25); } catch (_) {}
+      }
+    }
+  }
+  seenEvents = ids;
+}
+
+$("tabs").onclick = e => {
+  if (!e.target.dataset.f) return;
+  filter = e.target.dataset.f;
+  [...$("tabs").children].forEach(b => b.classList.toggle("on", b === e.target));
+  render();
+};
+$("q").oninput = render;
+$("notifyBtn").onclick = async () => {
+  if (!notifyOn && "Notification" in window && Notification.permission !== "granted") {
+    try { await Notification.requestPermission(); } catch (_) {}
+  }
+  notifyOn = !notifyOn;
+  $("notifyBtn").classList.toggle("on", notifyOn);
+  $("notifyBtn").textContent = notifyOn ? "🔔 Alerts on" : "🔔 Alerts in this tab";
+};
+
+if (IN_APP) $("notifyBtn").hidden = true;   // the app sends real notifications itself
+
+// Installable app (Android Chrome shows "Install app"; iPhone: Share > Add to Home Screen)
+if (!IN_APP && "serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+let installPrompt = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; $("installBtn").hidden = false; });
+$("installBtn").onclick = async () => { if (!installPrompt) return; installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; $("installBtn").hidden = true; };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); }); // fresh data when you open the app
+
+load();
+setInterval(load, 60 * 1000);   // re-read results every minute
+setInterval(render, 20 * 1000); // keep "x min ago" fresh
+</script>
+</body>
+</html>
