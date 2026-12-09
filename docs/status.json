@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-09T22:44:13Z",
+ "last_checked": "2026-12-09T22:54:13Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -111,18 +111,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-08T13:37:52Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
-   "title": "Local Legends Logos Enamel Pin Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/6ryyF8wZRYVCr75cVrDO3L/c3ec29a03d0e2d59616eb5bd3a1c7ebb/RockstarStore_Pins_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-09T22:44:13Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-rockstar-games-logo-tee",
@@ -813,6 +801,18 @@
    "last_change": "2026-12-08T13:37:52Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
+   "title": "Local Legends Logos Enamel Pin Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/6ryyF8wZRYVCr75cVrDO3L/c3ec29a03d0e2d59616eb5bd3a1c7ebb/RockstarStore_Pins_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-09T22:54:13Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
    "title": "Macca & Friends Magnet Set",
    "price": "$39.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-09T22:54:13Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Local Legends Logos Enamel Pin Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set"
+  },
   {
    "time": "2026-12-09T22:44:13Z",
    "type": "restock",
