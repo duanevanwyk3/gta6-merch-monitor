@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-10T00:56:58Z",
+ "last_checked": "2026-12-10T01:44:53Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -185,39 +185,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-10T00:16:58Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
-   "title": "Women’s Baddie Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": true
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-09T22:44:13Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1496,9 +1463,48 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-08T13:37:52Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
+   "title": "Women’s Baddie Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-10T01:44:53Z"
   }
  ],
  "events": [
+  {
+   "time": "2026-12-10T01:44:53Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
+  },
   {
    "time": "2026-12-10T00:16:58Z",
    "type": "restock",
