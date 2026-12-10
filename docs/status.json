@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-10T22:06:34Z",
+ "last_checked": "2026-12-10T23:23:29Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -47,7 +47,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/3O1UR9zBMrdkmzSz3AS5by/aca8b4de51fbffee88984cc928e272c5/3C.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
-   "is_new": false,
+   "is_new": true,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-08T13:37:52Z"
