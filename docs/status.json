@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-10T23:33:29Z",
+ "last_checked": "2026-12-10T23:43:29Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -185,6 +185,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-10T10:57:09Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
+   "title": "Vice City™ Varsity Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": true
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-10T23:43:29Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1354,43 +1391,6 @@
    "last_change": "2026-12-08T13:37:52Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
-   "title": "Vice City™ Varsity Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-08T13:37:52Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
    "title": "Vice City™ Varsity Tee",
    "price": "$29.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-10T23:43:29Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice City™ Varsity Hoodie ($89.99) — sizes: S",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie"
+  },
   {
    "time": "2026-12-10T10:57:09Z",
    "type": "restock",
