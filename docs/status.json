@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-11T12:05:04Z",
+ "last_checked": "2026-12-11T12:15:05Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -111,43 +111,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-08T13:37:52Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-rockstar-games-logo-tee",
-   "title": "Pink Rockstar Games Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2Cn6nXAnj164CEzUBpVcgU/b6fa21b70ae5961c1f2f4dd286a9a775/RockstarStore_2026_TShirt_4_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": true
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-11T11:35:05Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -923,6 +886,43 @@
    "last_change": "2026-12-08T13:37:52Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-rockstar-games-logo-tee",
+   "title": "Pink Rockstar Games Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2Cn6nXAnj164CEzUBpVcgU/b6fa21b70ae5961c1f2f4dd286a9a775/RockstarStore_2026_TShirt_4_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-11T12:15:05Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-black-and-pink",
    "title": "Rockstar Baseball Cap: Black and Pink",
    "price": "$29.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-11T12:15:05Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Pink Rockstar Games Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-rockstar-games-logo-tee"
+  },
   {
    "time": "2026-12-11T11:35:05Z",
    "type": "restock",
