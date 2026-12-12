@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-12T01:43:25Z",
+ "last_checked": "2026-12-12T01:53:25Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -168,7 +168,7 @@
     },
     {
      "size": "M",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "L",
@@ -184,7 +184,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-10T10:57:09Z"
+   "last_change": "2026-12-12T01:53:25Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-12T01:53:25Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
   {
    "time": "2026-12-11T13:36:17Z",
    "type": "restock",
