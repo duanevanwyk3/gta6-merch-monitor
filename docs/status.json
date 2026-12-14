@@ -1,46 +1,9 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-14T22:14:59Z",
+ "last_checked": "2026-12-14T22:24:59Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
-   "title": "Chunkee the Manatee Shirt",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4dxTf4ljp4qSEcik5iAhb9/1e46a2eabe817f6d518db14021207cc8/RockstarStore_TShirt_Chunkee_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": true
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
-  },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
    "title": "Double-Sided Leonida Map and Cover Art Poster",
@@ -150,43 +113,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-tee",
-   "title": "I Heart VC Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3tyoZhvdFD2jimaoXQost6/2d41ad20d2902d30cfe655750387b024/RockstarStore_TShirt_HeartVC_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": true
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T22:14:59Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
    "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
    "price": "$29.99",
@@ -222,6 +148,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:05:00Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
+   "title": "Vice Beach Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:24:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
@@ -610,6 +573,43 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
+   "title": "Chunkee the Manatee Shirt",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4dxTf4ljp4qSEcik5iAhb9/1e46a2eabe817f6d518db14021207cc8/RockstarStore_TShirt_Chunkee_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:24:59Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-holographic-sticker-collection",
    "title": "Grand Theft Auto VI and Rockstar Games Holographic Sticker Collection",
    "price": "$4.99",
@@ -779,6 +779,43 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-tee",
+   "title": "I Heart VC Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3tyoZhvdFD2jimaoXQost6/2d41ad20d2902d30cfe655750387b024/RockstarStore_TShirt_HeartVC_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:24:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vice-city-bumper-sticker",
@@ -1064,43 +1101,6 @@
    "title": "Tonal Black Grand Theft Auto VI Logo Tee",
    "price": "$29.99",
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T22:05:00Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
-   "title": "Vice Beach Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
    "is_new": true,
@@ -1499,6 +1499,24 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-14T22:24:59Z",
+   "type": "soldout",
+   "text": "❌ Sold out: I Heart VC Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-tee"
+  },
+  {
+   "time": "2026-12-14T22:24:59Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Chunkee the Manatee Shirt ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt"
+  },
+  {
+   "time": "2026-12-14T22:24:59Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice Beach Hoodie ($89.99) — sizes: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
+  },
   {
    "time": "2026-12-14T22:14:59Z",
    "type": "restock",
@@ -2080,24 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Manatees Football $39.99 → CA$56.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Plushie $39.99 → CA$56.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-plushie"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI: The Goodtime State – Vice City™ Collection $399.99 → CA$559.99",
-   "url": "https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Pink and Blue Grand Theft Auto VI Canvas Tote $39.99 → CA$53.49",
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-and-blue-grand-theft-auto-vi-canvas-tote"
   }
  ]
 }
