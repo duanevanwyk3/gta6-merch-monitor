@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-14T21:13:18Z",
+ "last_checked": "2026-12-14T22:05:00Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -19,11 +19,11 @@
     },
     {
      "size": "M",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "L",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XL",
@@ -150,38 +150,18 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
-   "title": "Keep Vice Nice Canvas Tote",
-   "price": "$19.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5evP4HbKSM9HdDvoGmoqi0/a588fccc82574f96cf9b7b62e8069bf6/RockstarStore_Tote_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
-   "title": "Macca & Friends Magnet Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
-   "title": "Tonal Black Grand Theft Auto VI Logo Tee",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
+   "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
    "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1v0KERvFnmPYFl62jtkrLo/8cc5cc44a545929ab312b29b4300df06/RockstarStore_TShirt_Tonal_Baby_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
    "is_new": true,
    "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
     {
      "size": "S",
      "in_stock": false
@@ -192,40 +172,36 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XXL",
      "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
-   "title": "Vice Beach Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
+   "title": "Vice Beach Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2XBqH6DSGdqWq0PUDOvrXf/de722518e17b85e7fe28ba0fcb950908/RockstarStore_TShirt_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
    "is_new": true,
    "sizes": [
     {
      "size": "S",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "M",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "L",
@@ -245,7 +221,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -266,7 +242,7 @@
     },
     {
      "size": "M",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "L",
@@ -282,25 +258,13 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-snapback-hat",
-   "title": "Vice City™ Manatees Snapback Hat",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5IfZGcjyggQS6CEJqweX5X/cec2fe85c455e6a19ea8919ba05405d1/RockstarStore_Manatees_Hat_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
-   "title": "Vice City™ Varsity Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey",
+   "title": "Vice City™ Manatees Football Jersey",
+   "price": "$69.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4jSi6pl1UaL7925SCmWtcq/811f940d220feed71c86606de355ab00/RockstarStore_Manatees_Jersey_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
    "is_new": true,
@@ -331,44 +295,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
-   "title": "Vice City™ Varsity Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": true
-    },
-    {
-     "size": "XL",
-     "in_stock": true
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T21:13:18Z"
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -903,6 +830,18 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
+   "title": "Keep Vice Nice Canvas Tote",
+   "price": "$19.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5evP4HbKSM9HdDvoGmoqi0/a588fccc82574f96cf9b7b62e8069bf6/RockstarStore_Tote_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
    "title": "Local Legends Logos Enamel Pin Set",
    "price": "$39.99",
@@ -913,6 +852,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+   "title": "Macca & Friends Magnet Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
@@ -1146,59 +1097,10 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
-   "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
+   "title": "Tonal Black Grand Theft Auto VI Logo Tee",
    "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1v0KERvFnmPYFl62jtkrLo/8cc5cc44a545929ab312b29b4300df06/RockstarStore_TShirt_Tonal_Baby_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-manatee-keychain",
-   "title": "Vice Beach Manatee Keychain",
-   "price": "$5.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4LgK9Uq2QiUb5nDYvYQm4p/af8bbf0f7ee4216595667da3886af4ba/RockstarStore_Keychain_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
-   "title": "Vice Beach Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2XBqH6DSGdqWq0PUDOvrXf/de722518e17b85e7fe28ba0fcb950908/RockstarStore_TShirt_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
    "is_new": true,
@@ -1228,6 +1130,55 @@
      "in_stock": false
     }
    ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
+   "title": "Vice Beach Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-manatee-keychain",
+   "title": "Vice Beach Manatee Keychain",
+   "price": "$5.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4LgK9Uq2QiUb5nDYvYQm4p/af8bbf0f7ee4216595667da3886af4ba/RockstarStore_Keychain_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
   },
@@ -1330,43 +1281,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey",
-   "title": "Vice City™ Manatees Football Jersey",
-   "price": "$69.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4jSi6pl1UaL7925SCmWtcq/811f940d220feed71c86606de355ab00/RockstarStore_Manatees_Jersey_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": true,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-plushie",
    "title": "Vice City™ Manatees Plushie",
    "price": "$39.99",
@@ -1377,6 +1291,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-snapback-hat",
+   "title": "Vice City™ Manatees Snapback Hat",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5IfZGcjyggQS6CEJqweX5X/cec2fe85c455e6a19ea8919ba05405d1/RockstarStore_Manatees_Hat_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-starter-jacket",
@@ -1426,6 +1352,80 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
+   "title": "Vice City™ Varsity Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
+   "title": "Vice City™ Varsity Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": true,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-14T22:05:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
@@ -1499,6 +1499,72 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Macca & Friends Magnet Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Manatees Snapback Hat ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-snapback-hat"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Keep Vice Nice Canvas Tote ($19.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice Beach Tee ($29.99) — sizes: S",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice Beach Hoodie ($89.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Varsity Hoodie ($89.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Tonal Black Grand Theft Auto VI Baby Logo Tee ($29.99) — sizes: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Tonal Black Grand Theft Auto VI Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
+   "time": "2026-12-14T22:05:00Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice City™ Manatees Football Jersey ($69.99) — sizes: XXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey"
+  },
   {
    "time": "2026-12-14T21:13:18Z",
    "type": "restock",
@@ -2032,72 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Black and Pink $29.99 → CA$42.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-black-and-pink"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Pink and Blue $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-pink-and-blue"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Blue and Pink $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-blue-and-pink"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Rockstar Baseball Cap: Black and Pink $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-black-and-pink"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Rockstar Baseball Cap: Pink and Blue $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Rockstar Baseball Cap: Blue and Pink $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-blue-and-pink"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Snapback Hat $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-snapback-hat"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Keep Vice Nice Canvas Tote $19.99 → CA$28.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Black Grand Theft Auto VI Logo Tee $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-logo-tee"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Pink Grand Theft Auto VI Logo Tee $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee"
   }
  ]
 }
