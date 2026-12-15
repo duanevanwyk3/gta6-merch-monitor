@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-15T03:50:35Z",
+ "last_checked": "2026-12-15T04:00:35Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -131,7 +131,7 @@
     },
     {
      "size": "M",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "L",
@@ -147,7 +147,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T22:05:00Z"
+   "last_change": "2026-12-15T04:00:35Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-15T04:00:35Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
    "time": "2026-12-14T23:37:42Z",
    "type": "soldout",
    "text": "❌ Sold out: Rockstar Baseball Cap: Pink and Blue ($29.99)",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: I Heart VC Shot Glass $5.99 → CA$8.99",
    "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-shotglass"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: I Heart VC Keychain $5.99 → CA$8.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-keychain"
   }
  ]
 }
