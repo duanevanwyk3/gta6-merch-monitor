@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-15T22:01:47Z",
+ "last_checked": "2026-12-15T23:19:12Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -139,7 +139,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -147,7 +147,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-15T21:11:47Z"
+   "last_change": "2026-12-15T23:19:12Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-15T23:19:12Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
    "time": "2026-12-15T21:41:47Z",
    "type": "soldout",
    "text": "❌ Sold out: I Heart Vice City™ Bumper Sticker ($2.99)",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI – Vice City Zippo® Lighter $39.99 → CA$56.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-zippo-lighter"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI – Vice City Money Clip $24.99 → CA$35.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip"
   }
  ]
 }
