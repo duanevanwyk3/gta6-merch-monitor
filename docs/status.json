@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-15T20:14:37Z",
+ "last_checked": "2026-12-15T21:11:47Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -113,6 +113,18 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vice-city-bumper-sticker",
+   "title": "I Heart Vice City™ Bumper Sticker",
+   "price": "$2.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/7jn5LO2GvDNNJ6HsgvnDde/b62ce7d287e616d6a0dac22a8f10ece3/RockstarStore_Sticker.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-15T21:11:47Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
    "title": "Vice City™ Golden Bear Varsity Jacket",
    "price": "$799.99",
@@ -139,7 +151,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -147,7 +159,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-15T04:00:35Z"
+   "last_change": "2026-12-15T21:11:47Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -705,18 +717,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:24:59Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vice-city-bumper-sticker",
-   "title": "I Heart Vice City™ Bumper Sticker",
-   "price": "$2.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/7jn5LO2GvDNNJ6HsgvnDde/b62ce7d287e616d6a0dac22a8f10ece3/RockstarStore_Sticker.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
@@ -1500,6 +1500,18 @@
  ],
  "events": [
   {
+   "time": "2026-12-15T21:11:47Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: I Heart Vice City™ Bumper Sticker ($2.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vice-city-bumper-sticker"
+  },
+  {
+   "time": "2026-12-15T21:11:47Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
    "time": "2026-12-15T04:00:35Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
@@ -2086,18 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Local Legends Logos Enamel Pin Set $39.99 → CA$56.99",
    "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Macca & Friends Mug $9.99 → CA$14.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: I Heart VC Shot Glass $5.99 → CA$8.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-shotglass"
   }
  ]
 }
