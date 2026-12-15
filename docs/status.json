@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-15T04:30:35Z",
+ "last_checked": "2026-12-15T05:44:10Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -11,7 +11,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/xlaBFIm9tmMsj2O4fP1J6/9053ea3034165e8f123475806e7f016f/RockstarStore_Map_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -119,7 +119,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/7rb3JwwcPBrYQKdRIEslxg/08615f834bfaeffe4a7554cc7f87d4aa/RockstarStore_VarsityJacket_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "XS",
@@ -131,7 +131,7 @@
     },
     {
      "size": "M",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "L",
@@ -156,7 +156,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6DNgJYFumJMd9VeS9IW2hm/156e56686f37c9499dce91e315ea433f/RockstarStore_Basketball_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -468,7 +468,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4dxTf4ljp4qSEcik5iAhb9/1e46a2eabe817f6d518db14021207cc8/RockstarStore_TShirt_Chunkee_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -604,7 +604,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6NOCjE13RB4cOWkpjw99ja/ec144c4212093591d89ef80d951c3aeb/RockstarStore_Dartboard_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -640,7 +640,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/Uua8wFjq4rKtKD12A2Xk6/96d0e9cb04d6cc93b829d952bfd91b61/RockstarStore_BaseballBat_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -652,7 +652,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/Q4WlMqv4hj2CfhvMNB3Ue/c52f2f5117ea12074902bee1219c6115/RockstarStore_Keychain_HeartVC_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -664,7 +664,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/7vaU153EzCcTE1xvGACHFq/22a7f51ab8461c2e12265ee89b200d41/RockstarStore_ShotGlass_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -676,7 +676,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/3tyoZhvdFD2jimaoXQost6/2d41ad20d2902d30cfe655750387b024/RockstarStore_TShirt_HeartVC_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -713,7 +713,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/7jn5LO2GvDNNJ6HsgvnDde/b62ce7d287e616d6a0dac22a8f10ece3/RockstarStore_Sticker.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -725,7 +725,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/5evP4HbKSM9HdDvoGmoqi0/a588fccc82574f96cf9b7b62e8069bf6/RockstarStore_Tote_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:05:00Z"
@@ -737,7 +737,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6ryyF8wZRYVCr75cVrDO3L/c3ec29a03d0e2d59616eb5bd3a1c7ebb/RockstarStore_Pins_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -749,7 +749,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:05:00Z"
@@ -761,7 +761,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6Vlx0BorKJexVmQSfPo42i/903dc6da0e11c942d4c6305ca0cb2b31/RockstarStore_Mug_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -992,7 +992,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/1v0KERvFnmPYFl62jtkrLo/8cc5cc44a545929ab312b29b4300df06/RockstarStore_TShirt_Tonal_Baby_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "XS",
@@ -1029,7 +1029,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1066,7 +1066,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1103,7 +1103,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4LgK9Uq2QiUb5nDYvYQm4p/af8bbf0f7ee4216595667da3886af4ba/RockstarStore_Keychain_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -1115,7 +1115,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/2XBqH6DSGdqWq0PUDOvrXf/de722518e17b85e7fe28ba0fcb950908/RockstarStore_TShirt_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1152,7 +1152,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/3tKdSdaNybLt5MLWf1BMzG/92b3c0d645d96e527fe3610959b2b040/RockstarStore_BeachTennis_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -1164,7 +1164,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/3rWFt5OZ5tjQ1GjND5qUW8/b02c212c8d2c53a37ebe27004651eb49/RockstarStore_TShirt_Gradient_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1201,7 +1201,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/5vxrPP332N0UppbmPNJOXF/bc7f9e8ccd32f1ffb1d92146ac3563b6/RockstarStore_Manatees_Jersey_Cropped_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "XS",
@@ -1238,7 +1238,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/2PxIlPidIad2KzbrjtFVg7/91a95c0a15264dec6488229870c4cbf8/RockstarStore_Manatees_Football_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -1250,7 +1250,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4jSi6pl1UaL7925SCmWtcq/811f940d220feed71c86606de355ab00/RockstarStore_Manatees_Jersey_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1287,7 +1287,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/2Fk2CdxIPqt3CmyMB7JGuE/e2840e8f3e45a7e81a6833b176c4617b/RockstarStore_Manatees_Plushie_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -1299,7 +1299,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/5IfZGcjyggQS6CEJqweX5X/cec2fe85c455e6a19ea8919ba05405d1/RockstarStore_Manatees_Hat_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:05:00Z"
@@ -1311,7 +1311,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/7D28bRvR1k5m1AEojx9C0X/3ab3bee4f92f6248b19a64a0ca4d9949/RockstarStore_Manatees_StarterJacket_01_R02.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1348,7 +1348,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/2lb8xQtaswemymuXZ0rNdr/f07f34c29eb67d73aa0d27bd373d5b6f/RockstarStore_Narcos_BasketballHoop_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
@@ -1360,7 +1360,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1397,7 +1397,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "S",
@@ -1471,7 +1471,7 @@
    "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
-   "is_new": true,
+   "is_new": false,
    "sizes": [
     {
      "size": "XS",
