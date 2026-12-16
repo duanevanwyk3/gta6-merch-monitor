@@ -1,9 +1,46 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-16T19:40:16Z",
+ "last_checked": "2026-12-16T19:50:16Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
+   "title": "Chunkee the Manatee Shirt",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4dxTf4ljp4qSEcik5iAhb9/1e46a2eabe817f6d518db14021207cc8/RockstarStore_TShirt_Chunkee_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-16T19:50:16Z"
+  },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
    "title": "Double-Sided Leonida Map and Cover Art Poster",
@@ -111,6 +148,43 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
+   "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1v0KERvFnmPYFl62jtkrLo/8cc5cc44a545929ab312b29b4300df06/RockstarStore_TShirt_Tonal_Baby_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-16T19:50:16Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -460,43 +534,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
-   "title": "Chunkee the Manatee Shirt",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4dxTf4ljp4qSEcik5iAhb9/1e46a2eabe817f6d518db14021207cc8/RockstarStore_TShirt_Chunkee_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T22:24:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-holographic-sticker-collection",
@@ -986,43 +1023,6 @@
    "last_change": "2026-12-14T23:37:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
-   "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1v0KERvFnmPYFl62jtkrLo/8cc5cc44a545929ab312b29b4300df06/RockstarStore_TShirt_Tonal_Baby_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T22:45:00Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
    "title": "Tonal Black Grand Theft Auto VI Logo Tee",
    "price": "$29.99",
@@ -1499,6 +1499,18 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-16T19:50:16Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Chunkee the Manatee Shirt ($29.99) — sizes: XXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt"
+  },
+  {
+   "time": "2026-12-16T19:50:16Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Tonal Black Grand Theft Auto VI Baby Logo Tee ($29.99) — sizes: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee"
+  },
   {
    "time": "2026-12-15T23:19:12Z",
    "type": "restock",
@@ -2086,18 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI and Rockstar Games Sticker Collection $9.99 → CA$12.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-sticker-collection"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI Keychain $14.99 → CA$21.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-keychain"
-  },
-  {
-   "time": "2026-12-13T19:10:30Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI – Vice City Zippo® Lighter $39.99 → CA$56.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-zippo-lighter"
   }
  ]
 }
