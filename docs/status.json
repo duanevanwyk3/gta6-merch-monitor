@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-18T18:56:36Z",
+ "last_checked": "2026-12-18T19:06:36Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -111,6 +111,27 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue",
+   "title": "Rockstar Baseball Cap: Pink and Blue",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/13KIak5bGjQG6Fn9RrTtmU/3f241c07868a3fb1cc710f4ab88ac40d/RockstarStore_2026_Rstar_Hat_3_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S-M",
+     "in_stock": true
+    },
+    {
+     "size": "L-XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-18T19:06:36Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -965,27 +986,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue",
-   "title": "Rockstar Baseball Cap: Pink and Blue",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/13KIak5bGjQG6Fn9RrTtmU/3f241c07868a3fb1cc710f4ab88ac40d/RockstarStore_2026_Rstar_Hat_3_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S-M",
-     "in_stock": false
-    },
-    {
-     "size": "L-XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-14T23:37:42Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
    "title": "Tonal Black Grand Theft Auto VI Baby Logo Tee",
    "price": "$29.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-18T19:06:36Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Rockstar Baseball Cap: Pink and Blue ($29.99) — sizes: S-M",
+   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue"
+  },
   {
    "time": "2026-12-17T23:07:10Z",
    "type": "soldout",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Varsity Hoodie CA$128.99 → $89.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie"
-  },
-  {
-   "time": "2026-12-13T22:07:04Z",
-   "type": "price",
-   "text": "💲 Price change: Tonal Black Grand Theft Auto VI Baby Logo Tee CA$42.99 → $29.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee"
   }
  ]
 }
