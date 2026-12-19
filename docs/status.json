@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-19T22:00:32Z",
+ "last_checked": "2026-12-19T22:10:31Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -132,43 +132,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-18T19:06:36Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
-   "title": "Vice Beach Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2XBqH6DSGdqWq0PUDOvrXf/de722518e17b85e7fe28ba0fcb950908/RockstarStore_TShirt_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": true
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-19T21:40:31Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -1146,6 +1109,43 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
+   "title": "Vice Beach Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2XBqH6DSGdqWq0PUDOvrXf/de722518e17b85e7fe28ba0fcb950908/RockstarStore_TShirt_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-19T22:10:31Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set",
    "title": "Vice Beach Tennis Set",
    "price": "$149.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-19T22:10:31Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice Beach Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
+  },
   {
    "time": "2026-12-19T21:40:31Z",
    "type": "restock",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: I Heart VC Baseball Bat CA$357.99 → $249.99",
    "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-baseball-bat"
-  },
-  {
-   "time": "2026-12-13T22:07:04Z",
-   "type": "price",
-   "text": "💲 Price change: Black and Pink Vice City™ Basketball CA$85.99 → $59.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball"
   }
  ]
 }
