@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-19T00:10:08Z",
+ "last_checked": "2026-12-19T00:20:08Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -111,18 +111,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
-   "title": "Keep Vice Nice Canvas Tote",
-   "price": "$19.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5evP4HbKSM9HdDvoGmoqi0/a588fccc82574f96cf9b7b62e8069bf6/RockstarStore_Tote_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-19T00:10:08Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue",
@@ -750,6 +738,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-15T21:41:47Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
+   "title": "Keep Vice Nice Canvas Tote",
+   "price": "$19.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5evP4HbKSM9HdDvoGmoqi0/a588fccc82574f96cf9b7b62e8069bf6/RockstarStore_Tote_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-19T00:20:08Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-19T00:20:08Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Keep Vice Nice Canvas Tote ($19.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote"
+  },
+  {
    "time": "2026-12-19T00:10:08Z",
    "type": "restock",
    "text": "✅ RESTOCK: Keep Vice Nice Canvas Tote ($19.99)",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Chunkee the Manatee Shirt CA$42.99 → $29.99",
    "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt"
-  },
-  {
-   "time": "2026-12-13T22:07:04Z",
-   "type": "price",
-   "text": "💲 Price change: Vice Beach Hoodie CA$128.99 → $89.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
   }
  ]
 }
