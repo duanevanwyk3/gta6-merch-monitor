@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-21T22:30:42Z",
+ "last_checked": "2026-12-21T22:40:44Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -148,7 +148,7 @@
     },
     {
      "size": "S",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "M",
@@ -168,7 +168,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-21T21:40:44Z"
+   "last_change": "2026-12-21T22:40:44Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-21T22:40:44Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
    "time": "2026-12-21T21:40:44Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Macca & Friends Mug CA$14.99 → $9.99",
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug"
-  },
-  {
-   "time": "2026-12-13T22:07:04Z",
-   "type": "price",
-   "text": "💲 Price change: I Heart VC Shot Glass CA$8.99 → $5.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-shotglass"
   }
  ]
 }
