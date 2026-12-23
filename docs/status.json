@@ -1,9 +1,120 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-23T18:36:01Z",
+ "last_checked": "2026-12-23T18:50:25Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee",
+   "title": "Black Grand Theft Auto VI Goodtime State Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1ZFI0pVa2Ehnl8f4LtfPW3/d86d4788bb63d0450ec830279a7b0fab/RockstarStore_2026_TShirt_9_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": true
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee",
+   "title": "Black Rockstar Games Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3yGKFUQpAw8FFh7Su63Sg3/2bd69a806adc2cf4499d90e6487e1cad/RockstarStore_2026_TShirt_7_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": true
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee",
+   "title": "Blue Grand Theft Auto VI Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1onP2miVCsbOlGwFkaiRy2/902f8a143c702ca32ee765c6b2237e06/RockstarStore_2026_TShirt_6_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
    "title": "Double-Sided Leonida Map and Cover Art Poster",
@@ -15,6 +126,42 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-holographic-sticker-collection",
+   "title": "Grand Theft Auto VI and Rockstar Games Holographic Sticker Collection",
+   "price": "$4.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2hkJ1Ze40XQpisz2l5wVsi/64e690224f9134f790d713d79a419111/RockstarStore_2026_Stickers_Group_2.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-sticker-collection",
+   "title": "Grand Theft Auto VI and Rockstar Games Sticker Collection",
+   "price": "$9.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/705Qmswsq5bmm76VjZeIOr/f07948e38fc54d4d9ab6042b48663175/RockstarStore_2026_Stickers_Group_1.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip",
+   "title": "Grand Theft Auto VI – Vice City Money Clip",
+   "price": "$24.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4HaKufMoFz4BY7MjQ7cMLC/4c01c7b11e17061591bc902bde22ebff/RockstarStore_2026_MoneyClip_1.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-gta-vi-original-score-by-justice-triple-black-vinyl",
@@ -123,6 +270,113 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-23T18:36:01Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
+   "title": "Pink Grand Theft Auto VI Goodtime State Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3ElkYS5tZtaBu7QxHXNwvZ/8b2323713823d9f851b278b15ebd123d/RockstarStore_2026_TShirt_2_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee",
+   "title": "Pink Grand Theft Auto VI Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/6GHHI4EH67yU8Ywo5cdZzN/77a2372c37654d66016a2ec4e3f592d0/RockstarStore_2026_TShirt_5_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": true
+    },
+    {
+     "size": "XXXL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
+   "title": "Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1EwvTM0A5FEDElPDRA7Qku/943a627da3abe065ad95edcd9a2d0f47/RockstarStore_2026_TShirt_13_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T18:50:25Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue",
@@ -265,43 +519,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee",
-   "title": "Black Grand Theft Auto VI Goodtime State Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1ZFI0pVa2Ehnl8f4LtfPW3/d86d4788bb63d0450ec830279a7b0fab/RockstarStore_2026_TShirt_9_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-logo-tee",
    "title": "Black Grand Theft Auto VI Logo Tee",
    "price": "$29.99",
@@ -372,43 +589,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee",
-   "title": "Black Rockstar Games Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3yGKFUQpAw8FFh7Su63Sg3/2bd69a806adc2cf4499d90e6487e1cad/RockstarStore_2026_TShirt_7_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-blue-and-pink-grand-theft-auto-vi-canvas-tote",
    "title": "Blue and Pink Grand Theft Auto VI Canvas Tote",
    "price": "$39.99",
@@ -425,43 +605,6 @@
    "title": "Blue Grand Theft Auto VI Goodtime State Tee",
    "price": "$29.99",
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6C9iZj9ZfCR3arK1XG4uIF/09253ad1c48b86e9d431d8a83a86ede9/RockstarStore_2026_TShirt_1_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee",
-   "title": "Blue Grand Theft Auto VI Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1onP2miVCsbOlGwFkaiRy2/902f8a143c702ca32ee765c6b2237e06/RockstarStore_2026_TShirt_6_Front.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
    "is_new": false,
@@ -602,30 +745,6 @@
    "last_change": "2026-12-16T20:20:16Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-holographic-sticker-collection",
-   "title": "Grand Theft Auto VI and Rockstar Games Holographic Sticker Collection",
-   "price": "$4.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2hkJ1Ze40XQpisz2l5wVsi/64e690224f9134f790d713d79a419111/RockstarStore_2026_Stickers_Group_2.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-sticker-collection",
-   "title": "Grand Theft Auto VI and Rockstar Games Sticker Collection",
-   "price": "$9.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/705Qmswsq5bmm76VjZeIOr/f07948e38fc54d4d9ab6042b48663175/RockstarStore_2026_Stickers_Group_1.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-black-and-pink",
    "title": "Grand Theft Auto VI Baseball Cap: Black and Pink",
    "price": "$29.99",
@@ -705,18 +824,6 @@
    "title": "Grand Theft Auto VI Winmau® Dartboard Set",
    "price": "$199.99",
    "image": "https://images.ctfassets.net/h1rqp7q66d54/6NOCjE13RB4cOWkpjw99ja/ec144c4212093591d89ef80d951c3aeb/RockstarStore_Dartboard_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip",
-   "title": "Grand Theft Auto VI – Vice City Money Clip",
-   "price": "$24.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4HaKufMoFz4BY7MjQ7cMLC/4c01c7b11e17061591bc902bde22ebff/RockstarStore_2026_MoneyClip_1.jpg?q=75&w=1920&fm=avif",
    "in_stock": false,
    "preorder": false,
    "is_new": false,
@@ -866,113 +973,6 @@
    "preorder": false,
    "is_new": false,
    "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
-   "title": "Pink Grand Theft Auto VI Goodtime State Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3ElkYS5tZtaBu7QxHXNwvZ/8b2323713823d9f851b278b15ebd123d/RockstarStore_2026_TShirt_2_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee",
-   "title": "Pink Grand Theft Auto VI Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/6GHHI4EH67yU8Ywo5cdZzN/77a2372c37654d66016a2ec4e3f592d0/RockstarStore_2026_TShirt_5_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
-   "title": "Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1EwvTM0A5FEDElPDRA7Qku/943a627da3abe065ad95edcd9a2d0f47/RockstarStore_2026_TShirt_13_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
   },
@@ -1499,6 +1499,60 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Grand Theft Auto VI and Rockstar Games Holographic Sticker Collection ($4.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-holographic-sticker-collection"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Grand Theft Auto VI and Rockstar Games Sticker Collection ($9.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-sticker-collection"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Grand Theft Auto VI – Vice City Money Clip ($24.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — sizes: M, L, XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Pink Grand Theft Auto VI Logo Tee ($29.99) — sizes: L, XL, XXL, XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — sizes: M, L, XL, XXL, XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Black Grand Theft Auto VI Goodtime State Tee ($29.99) — sizes: S, M, L, XL, XXL, XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Pink Grand Theft Auto VI Goodtime State Tee ($29.99) — sizes: M, L, XL, XXL, XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee"
+  },
+  {
+   "time": "2026-12-23T18:50:25Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Black Rockstar Games Logo Tee ($29.99) — sizes: S, M, L, XL, XXL, XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee"
+  },
   {
    "time": "2026-12-23T18:36:01Z",
    "type": "restock",
@@ -2044,60 +2098,6 @@
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-14T22:05:00Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Manatees Football Jersey ($69.99) — sizes: XXL",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Macca & Friends Magnet Set ($39.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Manatees Snapback Hat ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-snapback-hat"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Keep Vice Nice Canvas Tote ($19.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Chunkee the Manatee Shirt ($29.99) — sizes: S, M, L",
-   "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice Beach Hoodie ($89.99) — sizes: M",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L, XL",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Varsity Hoodie ($89.99) — sizes: XXL",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie"
-  },
-  {
-   "time": "2026-12-14T21:13:18Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Tonal Black Grand Theft Auto VI Logo Tee ($29.99) — sizes: XL",
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee"
   }
  ]
 }
