@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-23T22:18:54Z",
+ "last_checked": "2026-12-23T22:28:54Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -64,7 +64,7 @@
     },
     {
      "size": "XL",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XXL",
@@ -221,6 +221,39 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-23T18:50:25Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
+   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T22:28:54Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-blue-rockstar-games-logo-tee",
@@ -402,6 +435,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+   "title": "Macca & Friends Magnet Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-23T22:28:54Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
@@ -700,39 +745,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
-   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-23T22:18:54Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
    "title": "Chunkee the Manatee Shirt",
    "price": "$29.99",
@@ -976,18 +988,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
-   "title": "Macca & Friends Magnet Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-23T20:41:32Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
@@ -1499,6 +1499,18 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-23T22:28:54Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Macca & Friends Magnet Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
+  },
+  {
+   "time": "2026-12-23T22:28:54Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — sizes: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
   {
    "time": "2026-12-23T22:18:54Z",
    "type": "soldout",
@@ -2086,18 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: I Heart Vice City™ Bumper Sticker ($2.99)",
    "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vice-city-bumper-sticker"
-  },
-  {
-   "time": "2026-12-15T21:11:47Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: XL",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-15T04:00:35Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: M",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
   }
  ]
 }
