@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-24T15:49:06Z",
+ "last_checked": "2026-12-24T15:59:06Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -555,43 +555,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-22T00:58:03Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
-   "title": "Vice City™ Varsity Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": true
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-24T13:05:45Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
@@ -1465,6 +1428,43 @@
    "last_change": "2026-12-14T22:05:00Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
+   "title": "Vice City™ Varsity Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-24T15:59:06Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
    "title": "Women’s Baddie Tee",
    "price": "$29.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-24T15:59:06Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
+  },
   {
    "time": "2026-12-24T14:39:36Z",
    "type": "soldout",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — sizes: XS, S, M, L, XL",
    "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
-  },
-  {
-   "time": "2026-12-23T19:00:24Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Black Grand Theft Auto VI Logo Tee ($29.99) — sizes: S, M, L, XL, XXL, XXXL",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-logo-tee"
   }
  ]
 }
