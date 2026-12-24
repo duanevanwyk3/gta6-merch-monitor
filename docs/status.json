@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-24T02:20:23Z",
+ "last_checked": "2026-12-24T02:30:23Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -221,39 +221,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-23T18:50:25Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
-   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": true
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-23T22:28:54Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-blue-rockstar-games-logo-tee",
@@ -537,7 +504,7 @@
     },
     {
      "size": "XL",
-     "in_stock": true
+     "in_stock": false
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
@@ -698,6 +665,39 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
+   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-24T02:30:23Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-24T02:30:23Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
    "time": "2026-12-24T02:20:23Z",
    "type": "soldout",
    "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
@@ -2091,12 +2097,6 @@
    "time": "2026-12-19T07:08:51Z",
    "type": "soldout",
    "text": "❌ Sold out: Vice Beach Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
-  },
-  {
-   "time": "2026-12-19T06:48:51Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice Beach Tee ($29.99) — sizes: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
