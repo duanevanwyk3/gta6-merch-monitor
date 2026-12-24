@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-24T09:53:01Z",
+ "last_checked": "2026-12-24T10:03:01Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -392,6 +392,18 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+   "title": "Macca & Friends Magnet Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-24T10:03:01Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
    "title": "Pink Grand Theft Auto VI Goodtime State Tee",
    "price": "$29.99",
@@ -629,6 +641,39 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-23T19:00:24Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
+   "title": "Women’s Baddie Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": true
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-24T10:03:01Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -943,18 +988,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
-   "title": "Macca & Friends Magnet Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-24T08:18:11Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
@@ -1463,42 +1496,21 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-14T22:05:00Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
-   "title": "Women’s Baddie Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-24T08:38:11Z"
   }
  ],
  "events": [
+  {
+   "time": "2026-12-24T10:03:01Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Macca & Friends Magnet Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
+  },
+  {
+   "time": "2026-12-24T10:03:01Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Women’s Baddie Tee ($29.99) — sizes: XS",
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
+  },
   {
    "time": "2026-12-24T08:58:11Z",
    "type": "soldout",
@@ -2083,18 +2095,6 @@
   },
   {
    "time": "2026-12-21T22:40:44Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-21T21:40:44Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-21T20:34:40Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
