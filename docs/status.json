@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-24T08:48:11Z",
+ "last_checked": "2026-12-24T08:58:11Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -288,18 +288,6 @@
    "title": "Grand Theft Auto VI and Rockstar Games Sticker Collection",
    "price": "$9.99",
    "image": "https://images.ctfassets.net/h1rqp7q66d54/705Qmswsq5bmm76VjZeIOr/f07948e38fc54d4d9ab6042b48663175/RockstarStore_2026_Stickers_Group_1.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-23T18:50:25Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip",
-   "title": "Grand Theft Auto VI – Vice City Money Clip",
-   "price": "$24.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4HaKufMoFz4BY7MjQ7cMLC/4c01c7b11e17061591bc902bde22ebff/RockstarStore_2026_MoneyClip_1.jpg?q=75&w=1920&fm=avif",
    "in_stock": true,
    "preorder": false,
    "is_new": false,
@@ -822,6 +810,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip",
+   "title": "Grand Theft Auto VI – Vice City Money Clip",
+   "price": "$24.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4HaKufMoFz4BY7MjQ7cMLC/4c01c7b11e17061591bc902bde22ebff/RockstarStore_2026_MoneyClip_1.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-24T08:58:11Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-zippo-lighter",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-24T08:58:11Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Grand Theft Auto VI – Vice City Money Clip ($24.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-money-clip"
+  },
+  {
    "time": "2026-12-24T08:38:11Z",
    "type": "soldout",
    "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
@@ -2089,12 +2095,6 @@
   },
   {
    "time": "2026-12-21T20:34:40Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-21T19:38:26Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
