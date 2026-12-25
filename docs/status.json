@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-25T19:06:48Z",
+ "last_checked": "2026-12-25T19:16:48Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -406,7 +406,7 @@
     },
     {
      "size": "M",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "L",
@@ -426,7 +426,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-23T18:50:25Z"
+   "last_change": "2026-12-25T19:16:48Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-25T19:16:48Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Pink Grand Theft Auto VI Goodtime State Tee ($29.99) — now: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee"
+  },
+  {
    "time": "2026-12-25T11:35:33Z",
    "type": "soldout",
    "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Logo Tee ($29.99) — now: XXL",
    "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-logo-tee"
-  },
-  {
-   "time": "2026-12-24T12:17:02Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Macca & Friends Magnet Set ($39.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
   }
  ]
 }
