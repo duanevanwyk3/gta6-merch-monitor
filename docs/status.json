@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-25T01:28:22Z",
+ "last_checked": "2026-12-25T01:38:22Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -392,18 +392,6 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
-   "title": "Macca & Friends Magnet Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-25T01:08:22Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
    "title": "Pink Grand Theft Auto VI Goodtime State Tee",
    "price": "$29.99",
@@ -604,39 +592,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-25T00:58:24Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
-   "title": "Women’s Baddie Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": true
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-25T01:08:22Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -951,6 +906,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+   "title": "Macca & Friends Magnet Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-25T01:38:22Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
@@ -1496,9 +1463,54 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-24T16:19:06Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
+   "title": "Women’s Baddie Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-25T01:38:22Z"
   }
  ],
  "events": [
+  {
+   "time": "2026-12-25T01:38:22Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Macca & Friends Magnet Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
+  },
+  {
+   "time": "2026-12-25T01:38:22Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
+  },
   {
    "time": "2026-12-25T01:08:22Z",
    "type": "restock",
@@ -2085,18 +2097,6 @@
    "time": "2026-12-24T04:41:09Z",
    "type": "soldout",
    "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
-  },
-  {
-   "time": "2026-12-24T04:31:09Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Macca & Friends Magnet Set ($39.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
-  },
-  {
-   "time": "2026-12-24T04:11:09Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Women’s Baddie Tee ($29.99) — sizes: XS",
    "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
   }
  ]
