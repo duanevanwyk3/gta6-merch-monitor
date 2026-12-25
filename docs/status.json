@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-25T00:28:51Z",
+ "last_checked": "2026-12-25T00:58:24Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -579,7 +579,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -591,40 +591,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-25T00:08:51Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
-   "title": "Women’s Baddie Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": true
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-25T00:08:51Z"
+   "last_change": "2026-12-25T00:58:24Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1496,9 +1463,54 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-24T16:19:06Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
+   "title": "Women’s Baddie Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/5VXBXJBr31AcfnEKc875zi/af22085dd7753b2436222cf647d1253b/RockstarStore_TShirt_Baddie_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-25T00:58:24Z"
   }
  ],
  "events": [
+  {
+   "time": "2026-12-25T00:58:24Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: White Grand Theft Auto VI Macca the Gator Tee ($29.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee"
+  },
+  {
+   "time": "2026-12-25T00:58:24Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
+  },
   {
    "time": "2026-12-25T00:28:51Z",
    "type": "soldout",
@@ -2085,18 +2097,6 @@
    "time": "2026-12-24T03:51:10Z",
    "type": "soldout",
    "text": "❌ Sold out: Women’s Baddie Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
-  },
-  {
-   "time": "2026-12-24T02:50:23Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-24T02:40:23Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Women’s Baddie Tee ($29.99) — sizes: XS",
    "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee"
   }
  ]
