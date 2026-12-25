@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-25T08:08:31Z",
+ "last_checked": "2026-12-25T08:18:31Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -390,18 +390,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-13T22:07:04Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
-   "title": "Macca & Friends Magnet Set",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-25T08:08:31Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
@@ -953,6 +941,18 @@
    "last_change": "2026-12-13T22:07:04Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+   "title": "Macca & Friends Magnet Set",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4QdDBz4ejcVtcY9swVX84g/ffd72ed79230f8f1879a36b3323106a2/RockstarStore_Magnets_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-25T08:18:31Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
    "title": "Macca & Friends Mug",
    "price": "$9.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-25T08:18:31Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Macca & Friends Magnet Set ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
+  },
   {
    "time": "2026-12-25T08:08:31Z",
    "type": "restock",
@@ -2092,12 +2098,6 @@
    "type": "soldout",
    "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-24T10:13:01Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Macca & Friends Magnet Set ($39.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
   }
  ]
 }
