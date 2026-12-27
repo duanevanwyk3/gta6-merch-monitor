@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-27T21:15:23Z",
+ "last_checked": "2026-12-27T21:25:23Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -555,6 +555,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T21:05:23Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
+   "title": "Vice Beach Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": true
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-27T21:25:23Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee",
@@ -1134,43 +1171,6 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
-   "title": "Vice Beach Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/f1oj9325sGlhFjLNvHfPh/8412821373f8fade8469d92cb5e9e6f4/RockstarStore_Hoodie_ViceBeach_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T21:05:23Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-manatee-keychain",
    "title": "Vice Beach Manatee Keychain",
    "price": "$5.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-27T21:25:23Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice Beach Hoodie ($89.99) — sizes: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
+  },
   {
    "time": "2026-12-27T21:05:23Z",
    "type": "restock",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Blue and Pink $29.99 → CA$42.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-blue-and-pink"
-  },
-  {
-   "time": "2026-12-27T03:50:20Z",
-   "type": "price",
-   "text": "💲 Price change: Rockstar Baseball Cap: Black and Pink $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-black-and-pink"
   }
  ]
 }
