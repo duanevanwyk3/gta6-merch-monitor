@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-27T12:10:01Z",
+ "last_checked": "2026-12-27T12:20:01Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -93,7 +93,7 @@
     },
     {
      "size": "S",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "M",
@@ -109,7 +109,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T09:39:07Z"
+   "last_change": "2026-12-27T12:20:01Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-27T12:20:01Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — now: S",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
    "time": "2026-12-27T09:39:07Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — now: S",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Pink Grand Theft Auto VI Goodtime State Tee $29.99 → CA$42.99",
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee"
-  },
-  {
-   "time": "2026-12-27T03:50:20Z",
-   "type": "price",
-   "text": "💲 Price change: Black Rockstar Games Logo Tee $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee"
   }
  ]
 }
