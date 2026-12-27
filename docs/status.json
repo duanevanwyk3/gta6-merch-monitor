@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-27T21:25:23Z",
+ "last_checked": "2026-12-27T21:34:07Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -612,7 +612,7 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
@@ -628,7 +628,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T21:05:23Z"
+   "last_change": "2026-12-27T21:34:07Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-27T21:34:07Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
+  },
+  {
    "time": "2026-12-27T21:25:23Z",
    "type": "restock",
    "text": "✅ RESTOCK: Vice Beach Hoodie ($89.99) — sizes: XL",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Pink and Blue $29.99 → CA$42.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-pink-and-blue"
-  },
-  {
-   "time": "2026-12-27T03:50:20Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI Baseball Cap: Blue and Pink $29.99 → CA$42.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-blue-and-pink"
   }
  ]
 }
