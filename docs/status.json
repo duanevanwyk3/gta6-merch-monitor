@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-27T04:00:19Z",
+ "last_checked": "2026-12-27T04:10:20Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -93,7 +93,7 @@
     },
     {
      "size": "S",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "M",
@@ -109,7 +109,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T03:50:20Z"
+   "last_change": "2026-12-27T04:10:20Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-27T04:10:20Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee (CA$42.99) — now: S",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
    "time": "2026-12-27T03:50:20Z",
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI and Rockstar Games Holographic Sticker Collection $4.99 → CA$7.99",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Black Grand Theft Auto VI Goodtime State Tee CA$42.99 → $29.99",
    "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee"
-  },
-  {
-   "time": "2026-12-25T23:36:15Z",
-   "type": "price",
-   "text": "💲 Price change: Blue Grand Theft Auto VI Goodtime State Tee CA$42.99 → $29.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-goodtime-state-tee"
   }
  ]
 }
