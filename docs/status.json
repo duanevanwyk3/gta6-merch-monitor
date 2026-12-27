@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-27T23:33:21Z",
+ "last_checked": "2026-12-27T23:43:21Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -587,7 +587,7 @@
     },
     {
      "size": "L",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XL",
@@ -653,6 +653,18 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T21:05:23Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football",
+   "title": "Vice City™ Manatees Football",
+   "price": "$39.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2PxIlPidIad2KzbrjtFVg7/91a95c0a15264dec6488229870c4cbf8/RockstarStore_Manatees_Football_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-27T23:43:21Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
@@ -1269,18 +1281,6 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football",
-   "title": "Vice City™ Manatees Football",
-   "price": "$39.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2PxIlPidIad2KzbrjtFVg7/91a95c0a15264dec6488229870c4cbf8/RockstarStore_Manatees_Football_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T23:07:25Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey",
    "title": "Vice City™ Manatees Football Jersey",
    "price": "$69.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-27T23:43:21Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice City™ Manatees Football ($39.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
+  },
   {
    "time": "2026-12-27T23:33:21Z",
    "type": "restock",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice Beach Manatee Keychain $5.99 → CA$8.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-manatee-keychain"
-  },
-  {
-   "time": "2026-12-27T03:50:20Z",
-   "type": "price",
-   "text": "💲 Price change: Macca & Friends Magnet Set $39.99 → CA$56.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set"
   }
  ]
 }
