@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T14:45:40Z",
+ "last_checked": "2026-12-28T14:55:40Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -64,7 +64,7 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
@@ -72,7 +72,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T12:20:01Z"
+   "last_change": "2026-12-28T14:55:40Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-rockstar-games-logo-tee",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-28T14:55:40Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — now: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
    "time": "2026-12-28T14:45:40Z",
    "type": "restock",
    "text": "✅ RESTOCK: Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — sizes: L",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI: The Goodtime State – Vice City™ Collection CA$559.99 → $399.99",
    "url": "https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Pink and Blue Grand Theft Auto VI Canvas Tote CA$53.49 → $39.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-and-blue-grand-theft-auto-vi-canvas-tote"
   }
  ]
 }
