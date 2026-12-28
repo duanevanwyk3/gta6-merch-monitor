@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T16:10:33Z",
+ "last_checked": "2026-12-28T16:20:32Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -427,39 +427,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
-   "title": "Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1EwvTM0A5FEDElPDRA7Qku/943a627da3abe065ad95edcd9a2d0f47/RockstarStore_2026_TShirt_13_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": true
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T14:45:40Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-rockstar-baseball-cap-pink-and-blue",
@@ -1018,6 +985,39 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
+   "title": "Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1EwvTM0A5FEDElPDRA7Qku/943a627da3abe065ad95edcd9a2d0f47/RockstarStore_2026_TShirt_13_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-28T16:20:32Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-rockstar-games-logo-tee",
    "title": "Pink Rockstar Games Logo Tee",
    "price": "$29.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-28T16:20:32Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Pink Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
   {
    "time": "2026-12-28T16:10:33Z",
    "type": "soldout",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Narcos Mini Basketball Hoop CA$114.99 → $79.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-narcos-mini-basketball-hoop"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Football CA$56.99 → $39.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
   }
  ]
 }
