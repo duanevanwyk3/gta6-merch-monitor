@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T02:26:52Z",
+ "last_checked": "2026-12-28T02:36:52Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -575,7 +575,7 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
@@ -591,7 +591,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T01:42:12Z"
+   "last_change": "2026-12-28T02:36:52Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-28T02:36:52Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
+  },
+  {
    "time": "2026-12-28T02:06:52Z",
    "type": "soldout",
    "text": "❌ Sold out: I Heart VC Keychain ($5.99)",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Golden Bear Varsity Jacket CA$1,142.99 → $799.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Starter Jacket CA$285.99 → $199.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-starter-jacket"
   }
  ]
 }
