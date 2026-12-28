@@ -1,46 +1,9 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T09:20:09Z",
+ "last_checked": "2026-12-28T09:30:09Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee",
-   "title": "Black Grand Theft Auto VI Goodtime State Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/1ZFI0pVa2Ehnl8f4LtfPW3/d86d4788bb63d0450ec830279a7b0fab/RockstarStore_2026_TShirt_9_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": true
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T09:20:09Z"
-  },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-logo-tee",
    "title": "Black Grand Theft Auto VI Logo Tee",
@@ -641,6 +604,43 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee",
+   "title": "Black Grand Theft Auto VI Goodtime State Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/1ZFI0pVa2Ehnl8f4LtfPW3/d86d4788bb63d0450ec830279a7b0fab/RockstarStore_2026_TShirt_9_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-28T09:30:09Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-blue-and-pink-grand-theft-auto-vi-canvas-tote",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-28T09:30:09Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Black Grand Theft Auto VI Goodtime State Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee"
+  },
+  {
    "time": "2026-12-28T09:20:09Z",
    "type": "restock",
    "text": "✅ RESTOCK: Black Grand Theft Auto VI Goodtime State Tee ($29.99) — sizes: S",
@@ -2092,12 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Blue Grand Theft Auto VI Logo Tee CA$42.99 → $29.99",
    "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Black Grand Theft Auto VI Goodtime State Tee CA$42.99 → $29.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee"
   }
  ]
 }
