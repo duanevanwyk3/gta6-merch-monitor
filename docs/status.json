@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T01:32:12Z",
+ "last_checked": "2026-12-28T01:42:12Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -587,7 +587,7 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
@@ -603,7 +603,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T01:12:12Z"
+   "last_change": "2026-12-28T01:42:12Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -641,43 +641,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T21:05:23Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
-   "title": "Vice City™ Varsity Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": true
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T01:12:12Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
@@ -1465,6 +1428,43 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
+   "title": "Vice City™ Varsity Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-28T01:42:12Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
    "title": "Women’s Baddie Tee",
    "price": "$29.99",
@@ -1499,6 +1499,18 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-28T01:42:12Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
+  },
+  {
+   "time": "2026-12-28T01:42:12Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
+  },
   {
    "time": "2026-12-28T01:12:12Z",
    "type": "restock",
@@ -2086,18 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Manatees Football Jersey CA$99.99 → $69.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Double-Sided Leonida Map and Cover Art Poster CA$0.99 → $0.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster"
-  },
-  {
-   "time": "2026-12-27T04:10:20Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee (CA$42.99) — now: S",
-   "url": "https://store.rockstargames.com/merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
   }
  ]
 }
