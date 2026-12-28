@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-28T01:52:12Z",
+ "last_checked": "2026-12-28T02:06:52Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -392,18 +392,6 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-keychain",
-   "title": "I Heart VC Keychain",
-   "price": "$5.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/Q4WlMqv4hj2CfhvMNB3Ue/c52f2f5117ea12074902bee1219c6115/RockstarStore_Keychain_HeartVC_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T22:37:25Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
    "title": "Pink Grand Theft Auto VI Goodtime State Tee",
    "price": "$29.99",
@@ -641,6 +629,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T21:05:23Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
+   "title": "Vice City™ Varsity Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": true
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-28T02:06:52Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
@@ -895,6 +920,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-keychain",
+   "title": "I Heart VC Keychain",
+   "price": "$5.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/Q4WlMqv4hj2CfhvMNB3Ue/c52f2f5117ea12074902bee1219c6115/RockstarStore_Keychain_HeartVC_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-28T02:06:52Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-shotglass",
@@ -1428,43 +1465,6 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
-   "title": "Vice City™ Varsity Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/2ASWXxqQOzKp8K0i82oUyC/a25a58d0ad0eca629d87353645f68802/RockstarStore_TShirt_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-28T01:42:12Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-womens-baddie-tee",
    "title": "Women’s Baddie Tee",
    "price": "$29.99",
@@ -1499,6 +1499,18 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-28T02:06:52Z",
+   "type": "soldout",
+   "text": "❌ Sold out: I Heart VC Keychain ($5.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-keychain"
+  },
+  {
+   "time": "2026-12-28T02:06:52Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
+  },
   {
    "time": "2026-12-28T01:42:12Z",
    "type": "restock",
@@ -2086,18 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Vice City™ Manatees Starter Jacket CA$285.99 → $199.99",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-starter-jacket"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Cropped Football Jersey CA$71.99 → $49.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-cropped-football-jersey"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Vice City™ Manatees Football Jersey CA$99.99 → $69.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey"
   }
  ]
 }
