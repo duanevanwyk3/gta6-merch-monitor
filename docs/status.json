@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-29T00:30:59Z",
+ "last_checked": "2026-12-29T01:45:52Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -410,7 +410,7 @@
     },
     {
      "size": "L",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XL",
@@ -450,43 +450,6 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
-   "title": "Tonal Black Grand Theft Auto VI Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": true
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T21:05:23Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
    "title": "Vice City™ Golden Bear Varsity Jacket",
    "price": "$799.99",
@@ -522,43 +485,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T21:05:23Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
-   "title": "Vice City™ Varsity Hoodie",
-   "price": "$89.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": true
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-29T00:30:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1097,6 +1023,43 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
+   "title": "Tonal Black Grand Theft Auto VI Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4Hy4vUCR3n4Aw7rHQQeAj7/a044d2319ecf7040c683191f53feed8e/RockstarStore_TShirt_Tonal_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-29T01:45:52Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
    "title": "Vice Beach Hoodie",
    "price": "$89.99",
@@ -1391,6 +1354,43 @@
    "last_change": "2026-12-27T04:50:42Z"
   },
   {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie",
+   "title": "Vice City™ Varsity Hoodie",
+   "price": "$89.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4CZbeOEQVfRqSwDDSNnk9c/480cbd6234498a6cc49fabb5f9e62c71/RockstarStore_Hoodie_Varsity_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-29T01:45:52Z"
+  },
+  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee",
    "title": "Vice City™ Varsity Tee",
    "price": "$29.99",
@@ -1499,6 +1499,18 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-29T01:45:52Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Vice City™ Varsity Hoodie ($89.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-hoodie"
+  },
+  {
+   "time": "2026-12-29T01:45:52Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Tonal Black Grand Theft Auto VI Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee"
+  },
   {
    "time": "2026-12-29T00:30:59Z",
    "type": "restock",
@@ -2086,18 +2098,6 @@
    "type": "price",
    "text": "💲 Price change: Grand Theft Auto VI and Rockstar Games Sticker Collection CA$12.99 → $9.99",
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-and-rockstar-games-sticker-collection"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI Keychain CA$21.99 → $14.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-keychain"
-  },
-  {
-   "time": "2026-12-27T04:50:42Z",
-   "type": "price",
-   "text": "💲 Price change: Grand Theft Auto VI – Vice City Zippo® Lighter CA$56.99 → $39.99",
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-vice-city-zippo-lighter"
   }
  ]
 }
