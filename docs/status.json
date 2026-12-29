@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-29T13:25:34Z",
+ "last_checked": "2026-12-29T13:35:34Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -455,7 +455,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -463,7 +463,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T21:05:23Z"
+   "last_change": "2026-12-29T13:35:34Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-29T13:35:34Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
+  },
+  {
    "time": "2026-12-29T07:57:46Z",
    "type": "soldout",
    "text": "❌ Sold out: Vice City™ Varsity Hoodie ($89.99)",
@@ -2091,12 +2097,6 @@
    "time": "2026-12-27T20:45:23Z",
    "type": "soldout",
    "text": "❌ Sold out: Vice Beach Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
-  },
-  {
-   "time": "2026-12-27T20:35:23Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice Beach Tee ($29.99) — sizes: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
