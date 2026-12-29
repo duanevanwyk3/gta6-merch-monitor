@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-29T20:21:11Z",
+ "last_checked": "2026-12-29T20:31:10Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -464,6 +464,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-29T13:35:34Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey",
+   "title": "Vice City™ Manatees Football Jersey",
+   "price": "$69.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4jSi6pl1UaL7925SCmWtcq/811f940d220feed71c86606de355ab00/RockstarStore_Manatees_Jersey_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-29T20:31:10Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
@@ -1244,43 +1281,6 @@
    "last_change": "2026-12-27T23:53:21Z"
   },
   {
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey",
-   "title": "Vice City™ Manatees Football Jersey",
-   "price": "$69.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4jSi6pl1UaL7925SCmWtcq/811f940d220feed71c86606de355ab00/RockstarStore_Manatees_Jersey_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-plushie",
    "title": "Vice City™ Manatees Plushie",
    "price": "$39.99",
@@ -1499,6 +1499,12 @@
   }
  ],
  "events": [
+  {
+   "time": "2026-12-29T20:31:10Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Vice City™ Manatees Football Jersey ($69.99) — sizes: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football-jersey"
+  },
   {
    "time": "2026-12-29T13:35:34Z",
    "type": "restock",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice City™ Golden Bear Varsity Jacket ($799.99) — now: S",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket"
-  },
-  {
-   "time": "2026-12-27T20:45:23Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Vice Beach Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
 }
