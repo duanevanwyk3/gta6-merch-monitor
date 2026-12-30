@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T20:54:23Z",
+ "last_checked": "2026-12-30T21:04:23Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -171,7 +171,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -183,7 +183,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-30T20:30:57Z"
+   "last_change": "2026-12-30T21:04:23Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T21:04:23Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee"
+  },
+  {
    "time": "2026-12-30T20:30:57Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: XL",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-27T23:53:21Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Vice City™ Manatees Football ($39.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
   }
  ]
 }
