@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T19:29:59Z",
+ "last_checked": "2026-12-30T19:39:59Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -316,18 +316,6 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
-   "title": "Macca & Friends Mug",
-   "price": "$9.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/6Vlx0BorKJexVmQSfPo42i/903dc6da0e11c942d4c6305ca0cb2b31/RockstarStore_Mug_01.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-30T19:29:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-goodtime-state-tee",
@@ -839,6 +827,18 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
+   "title": "Macca & Friends Mug",
+   "price": "$9.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/6Vlx0BorKJexVmQSfPo42i/903dc6da0e11c942d4c6305ca0cb2b31/RockstarStore_Mug_01.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-30T19:39:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-pink-and-blue-grand-theft-auto-vi-canvas-tote",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T19:39:59Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Macca & Friends Mug ($9.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-macca-and-friends-mug"
+  },
+  {
    "time": "2026-12-30T19:29:59Z",
    "type": "restock",
    "text": "✅ RESTOCK: Macca & Friends Mug ($9.99)",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Vice City™ Manatees Football ($39.99)",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
-  },
-  {
-   "time": "2026-12-27T23:33:21Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
 }
