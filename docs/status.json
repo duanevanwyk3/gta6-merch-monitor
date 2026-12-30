@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T13:23:47Z",
+ "last_checked": "2026-12-30T13:33:47Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -184,43 +184,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-rockstar-games-logo-tee",
-   "title": "Blue Rockstar Games Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/4ovJjiazPRaDEK4SuPg0EU/fa9139276f4fa579b5818156f368be65/RockstarStore_2026_TShirt_3_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": true,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": true
-    },
-    {
-     "size": "XXL",
-     "in_stock": false
-    },
-    {
-     "size": "XXXL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-30T07:53:21Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -558,6 +521,43 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-rockstar-games-logo-tee",
+   "title": "Blue Rockstar Games Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/4ovJjiazPRaDEK4SuPg0EU/fa9139276f4fa579b5818156f368be65/RockstarStore_2026_TShirt_3_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": false,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": false
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    },
+    {
+     "size": "XXL",
+     "in_stock": false
+    },
+    {
+     "size": "XXXL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-30T13:33:47Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-chunkee-the-manatee-shirt",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T13:33:47Z",
+   "type": "soldout",
+   "text": "❌ Sold out: Blue Rockstar Games Logo Tee ($29.99)",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-rockstar-games-logo-tee"
+  },
+  {
    "time": "2026-12-30T13:03:47Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Black Rockstar Games Logo Tee ($29.99) — now: XXXL",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Vice City™ Manatees Starter Jacket ($199.99) — sizes: M, L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-starter-jacket"
-  },
-  {
-   "time": "2026-12-27T21:34:07Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
 }
