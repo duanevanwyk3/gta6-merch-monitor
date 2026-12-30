@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T17:27:27Z",
+ "last_checked": "2026-12-30T17:37:28Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -184,6 +184,39 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
+   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "XS",
+     "in_stock": false
+    },
+    {
+     "size": "S",
+     "in_stock": false
+    },
+    {
+     "size": "M",
+     "in_stock": true
+    },
+    {
+     "size": "L",
+     "in_stock": false
+    },
+    {
+     "size": "XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-30T17:37:28Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -486,39 +519,6 @@
    "preorder": false,
    "is_new": false,
    "sizes": [],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
-   "title": "Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/3TtcixPZZE0Y1BXzs3ZpRW/42c1d5706dadf7a9c6928d6f40970360/RockstarStore_2026_TShirt_12_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "XS",
-     "in_stock": false
-    },
-    {
-     "size": "S",
-     "in_stock": false
-    },
-    {
-     "size": "M",
-     "in_stock": false
-    },
-    {
-     "size": "L",
-     "in_stock": false
-    },
-    {
-     "size": "XL",
-     "in_stock": false
-    }
-   ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
   },
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T17:37:28Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Blue Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99) — sizes: M",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-womens-cropped-baby-logo-tee"
+  },
+  {
    "time": "2026-12-30T15:50:11Z",
    "type": "soldout",
    "text": "❌ Sold out: Vice City™ Manatees Football Jersey ($69.99)",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Vice Beach Tennis Set ($149.99)",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set"
-  },
-  {
-   "time": "2026-12-27T22:04:06Z",
-   "type": "soldout",
-   "text": "❌ Sold out: Vice Beach Hoodie ($89.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-hoodie"
   }
  ]
 }
