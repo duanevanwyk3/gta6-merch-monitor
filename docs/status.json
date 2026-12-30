@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T21:24:24Z",
+ "last_checked": "2026-12-30T21:34:23Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -377,7 +377,7 @@
     },
     {
      "size": "XL",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XXL",
@@ -389,7 +389,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-27T04:50:42Z"
+   "last_change": "2026-12-30T21:34:23Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-golden-bear-varsity-jacket",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T21:34:23Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Pink Grand Theft Auto VI Logo Tee ($29.99) — now: XL",
+   "url": "https://store.rockstargames.com/merchandise/buy-pink-grand-theft-auto-vi-logo-tee"
+  },
+  {
    "time": "2026-12-30T21:04:23Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: XL",
@@ -2091,12 +2097,6 @@
    "time": "2026-12-28T00:23:22Z",
    "type": "soldout",
    "text": "❌ Sold out: Vice City™ Varsity Tee ($29.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-28T00:03:21Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
   }
  ]
