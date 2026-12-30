@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-30T19:10:00Z",
+ "last_checked": "2026-12-30T19:19:59Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -220,6 +220,27 @@
    "sizes": [],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
+  },
+  {
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-black-and-pink",
+   "title": "Grand Theft Auto VI Baseball Cap: Black and Pink",
+   "price": "$29.99",
+   "image": "https://images.ctfassets.net/h1rqp7q66d54/7loZBpivaMj99DL5twdCJh/ef1d49a0be0ba1ba7b1a779577c74c48/RockstarStore_2026_VI_Hat_1_Front.jpg?q=75&w=1920&fm=avif",
+   "in_stock": true,
+   "preorder": false,
+   "is_new": false,
+   "sizes": [
+    {
+     "size": "S-M",
+     "in_stock": true
+    },
+    {
+     "size": "L-XL",
+     "in_stock": false
+    }
+   ],
+   "first_seen": "2026-12-08T13:37:52Z",
+   "last_change": "2026-12-30T19:19:59Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-gta-vi-original-score-by-justice-triple-black-vinyl",
@@ -595,27 +616,6 @@
    ],
    "first_seen": "2026-12-08T13:37:52Z",
    "last_change": "2026-12-27T04:50:42Z"
-  },
-  {
-   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-black-and-pink",
-   "title": "Grand Theft Auto VI Baseball Cap: Black and Pink",
-   "price": "$29.99",
-   "image": "https://images.ctfassets.net/h1rqp7q66d54/7loZBpivaMj99DL5twdCJh/ef1d49a0be0ba1ba7b1a779577c74c48/RockstarStore_2026_VI_Hat_1_Front.jpg?q=75&w=1920&fm=avif",
-   "in_stock": false,
-   "preorder": false,
-   "is_new": false,
-   "sizes": [
-    {
-     "size": "S-M",
-     "in_stock": false
-    },
-    {
-     "size": "L-XL",
-     "in_stock": false
-    }
-   ],
-   "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-30T18:50:00Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-blue-and-pink",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2026-12-30T19:19:59Z",
+   "type": "restock",
+   "text": "✅ RESTOCK: Grand Theft Auto VI Baseball Cap: Black and Pink ($29.99) — sizes: S-M",
+   "url": "https://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-baseball-cap-black-and-pink"
+  },
+  {
    "time": "2026-12-30T18:59:59Z",
    "type": "soldout",
    "text": "❌ Sold out: Macca & Friends Mug ($9.99)",
@@ -2092,12 +2098,6 @@
    "type": "soldout",
    "text": "❌ Sold out: Vice City™ Manatees Football ($39.99)",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-manatees-football"
-  },
-  {
-   "time": "2026-12-27T23:07:25Z",
-   "type": "restock",
-   "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
   }
  ]
 }
