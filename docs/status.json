@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2026-12-31T07:09:49Z",
+ "last_checked": "2026-12-31T07:19:49Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -377,7 +377,7 @@
     },
     {
      "size": "XL",
-     "in_stock": true
+     "in_stock": false
     },
     {
      "size": "XXL",
