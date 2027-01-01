@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2027-01-01T23:17:41Z",
+ "last_checked": "2027-01-01T23:27:41Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -146,11 +146,11 @@
     },
     {
      "size": "XXXL",
-     "in_stock": false
+     "in_stock": true
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2027-01-01T16:55:18Z"
+   "last_change": "2027-01-01T23:27:41Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2027-01-01T23:27:41Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: XXXL",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee"
+  },
+  {
    "time": "2027-01-01T16:55:18Z",
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: L",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
-  },
-  {
-   "time": "2026-12-28T02:06:52Z",
-   "type": "soldout",
-   "text": "❌ Sold out: I Heart VC Keychain ($5.99)",
-   "url": "https://store.rockstargames.com/merchandise/buy-i-heart-vc-keychain"
   }
  ]
 }
