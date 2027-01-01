@@ -1,6 +1,6 @@
 {
  "store": "https://store.rockstargames.com/grand-theft-auto-vi-collection",
- "last_checked": "2027-01-01T15:30:01Z",
+ "last_checked": "2027-01-01T15:40:02Z",
  "last_error": null,
  "interval_min": 10.0,
  "products": [
@@ -134,7 +134,7 @@
     },
     {
      "size": "L",
-     "in_stock": false
+     "in_stock": true
     },
     {
      "size": "XL",
@@ -150,7 +150,7 @@
     }
    ],
    "first_seen": "2026-12-08T13:37:52Z",
-   "last_change": "2026-12-30T21:04:23Z"
+   "last_change": "2027-01-01T15:40:02Z"
   },
   {
    "url": "https://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -1500,6 +1500,12 @@
  ],
  "events": [
   {
+   "time": "2027-01-01T15:40:02Z",
+   "type": "restock",
+   "text": "📏 SIZE RESTOCK: Blue Grand Theft Auto VI Logo Tee ($29.99) — now: L",
+   "url": "https://store.rockstargames.com/merchandise/buy-blue-grand-theft-auto-vi-logo-tee"
+  },
+  {
    "time": "2027-01-01T05:57:11Z",
    "type": "soldout",
    "text": "❌ Sold out: Black Grand Theft Auto VI Women’s Cropped Baby Logo Tee ($29.99)",
@@ -2092,12 +2098,6 @@
    "type": "restock",
    "text": "✅ RESTOCK: Vice City™ Varsity Tee ($29.99) — sizes: L",
    "url": "https://store.rockstargames.com/merchandise/buy-vice-city-varsity-tee"
-  },
-  {
-   "time": "2026-12-28T01:42:12Z",
-   "type": "restock",
-   "text": "📏 SIZE RESTOCK: Vice Beach Tee ($29.99) — now: L",
-   "url": "https://store.rockstargames.com/merchandise/buy-vice-beach-tee"
   }
  ]
 }
